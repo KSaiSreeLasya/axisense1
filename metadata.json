@@ -1,0 +1,6 @@
+{
+  "name": "AxiSense.io",
+  "description": "High-fidelity IoT telematics, intelligent Battery Management Systems (BMS), and real-time energy analytics for electric mobility and smart grids.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
